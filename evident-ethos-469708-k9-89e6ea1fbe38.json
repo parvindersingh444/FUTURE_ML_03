@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "evident-ethos-469708-k9",
+  "private_key_id": "89e6ea1fbe38ed84f9498e582f525e733110cdbd",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCmiZgoVEkWISLK\nqgiOK7pWzvFmKxFxqYUaKypM4KVHBzXbwn/MC8BLtaMW6YkRm2CwyDeooxQKE7y2\nqghaxCgKYNVkYaZA+sOzk2Nk7OGWQIWw61Cneb1GUXSukoF1sdYz7f2wrPZKg3Fy\nwyCwg8o4yt9VuexVLt7cMctYfkM9qwksvfWnZ6zD9nwrpbJ67vcbwR7lfOv8inNb\ncJUi3E9riqnVzgCoZF/ntPGObVQVb8XzwR97JiVz6uQRzdT8grT8u82Eh33l6zcw\nQYDGH46vYMuagYRwQwanHLmVI1qNJcbDVX13hIxuRgl4t/OUIo3JsERNEjddlSr8\nIE2oPeMfAgMBAAECggEAE2v6hcGGoIEOyKnZw5LP8W3C81JUf3fwoOOl1D9ipwzt\nOArP0qEQNQQi1/o2VQpU1WkULKOQI7i3imn7/XHg5Yzzdfh5ZhyYlCm9Lrj9egNe\nVAqtZkqpSzkWrYFCfdJWk8nOizswofIAWgztlAhanhLyxtGfATQtI2rfNxvKhbdr\nFt/hXV8bUnbv89H3mKQ8rKK4YLLGf+4mcK7AMzx3QGsQqiZ7sAZ0AH3iz2TQWUsS\nHt7pJKDlLOMxzcfudkEg7O1eUHIXi0W63C5oBxvXFjeRDHgicbNUYxGUqbl+Swfv\ni0oNJpxdB/Ijqq1Z6twO67tn08SuB1kmXtfTxQrrsQKBgQDqcNC3FABKs5eofoII\nbJhjXYVFyfT4IXMopPiqxi32PwSL7oorjtARz7gw6z72ZWZPgi7ggx2mT4E/Pvsf\nsFP3SSUOGk19IwHtOVYnJMUmAwJQ6cU0Ii4B/oDCTqQSvypUYpiZblA2WSBZtSkR\n2z3siM9KtZTOeai0fCFKzp8emQKBgQC12jT7aRWQ1j+YiGX4R3xZO2x7YBbvT3aa\n+L9/YWGpoc/NaIywVtYfCRX/VIPAqTCjOl73EjmKGi80t7OEOLxiU3uTTwPozOrC\nHO1JKslNpCQWztdYyOGZ1KfmJjyO9pqHAMoBhcmZw9mQ6+KZO46FulHVWDwipqfo\nnd3l2Rg6dwKBgQC4UCGHDc587FzbNzp77QSRekEA8RoKyiGDXs+xU0VnR3wHl25B\neHHUzv38V7aUeHvLHopEMFDrI651TsqXy0T4MSVUxREOxKsLGfzFoX7tt4fmnSNR\nLV4Ga1RHbxRHOMvKtAlM9xFQ6Rkp7edwBnHUuGpgTgnDmpor6zsxWOh4YQKBgQCg\nY6ZbH2G/7tcEZzjYc+Q+p2SUpDlWNFW9dSsg4/jJLkgjONTtKomLse3O1vGlWRPm\nwzLC4zYQkeuUqXkRYyDz8AGL+SLPjvx23CCEadJGQkD6RNA2JGal0KONH6hFx0af\nT5jbIu6eSdh4MzQWRir700sdycawISDyz1nIwWLXHQKBgQCuY6knnKRcVD1eDUad\noBwkixJJHiIOjDMIZappqRsbjhC+dzAVgO/C0YNkmxWPQ/G3wBbgoF3LHFiyXwMa\nNf+cOaB1oqyAGShAqGY0AQqXFBNvLx8ebQgMmsqcKnaG4R2Sgu/Io804//nZCMrQ\nLctvCa8RJ2VnMUhGR78apKDPSg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "dialogflow-chatbot@evident-ethos-469708-k9.iam.gserviceaccount.com",
+  "client_id": "104946406465470341426",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/dialogflow-chatbot%40evident-ethos-469708-k9.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
